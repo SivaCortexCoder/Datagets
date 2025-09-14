@@ -22,7 +22,7 @@ const HeroSection2 = () => {
               Personalization Engine
             </p>
 
-            <h1 className="text-[35px]/12 md:text-[54px]/16 lg:text-[40px]/14 xl:text-[45px]/16 font-semibold max-w-3xl lg:max-w-none mt-4">
+            <h1 className="text-[30px]/12 md:text-[50px]/16 lg:text-[40px]/14 xl:text-[45px]/16 font-semibold max-w-3xl lg:max-w-none mt-4">
              You've Brought the Right Audience to Your Site <br />
               <span className="bg-gradient-to-r from-violet-600 to-indigo-600 bg-clip-text text-transparent md:text-[50px]/16 lg:text-[40px]/14 xl:text-[45px]/16">
                 Now Let DATAGETS AI Convert Them
